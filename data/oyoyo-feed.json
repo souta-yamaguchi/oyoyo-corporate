@@ -1,31 +1,109 @@
 {
-  "updated_at": "2026-12-07T02:11:14+00:00",
+  "updated_at": "2026-12-08T06:56:52+00:00",
   "count": 28,
   "sources": {
-    "youtube": 10,
     "bluesky": 12,
+    "youtube": 10,
     "mastodon": 6
   },
   "items": [
     {
+      "source": "bluesky",
+      "text": "この前姪っ子の鼻を噛みつきそうになって肝が冷えたんだぞ\n躾を楽になんて…😭ｵﾖﾖｰ",
+      "author": "@ugipopo.bsky.social",
+      "url": "https://bsky.app/profile/ugipopo.bsky.social/post/3n44rhxzms22c",
+      "posted_at": "2026-12-08T02:11:23.248Z",
+      "lang": "ja"
+    },
+    {
       "source": "youtube",
-      "text": "Igwe oyoyo #viralshort everyone #fyp",
-      "author": "Sis Ifeoma Recca ",
-      "url": "https://www.youtube.com/watch?v=xxMVXlsmg5g",
-      "posted_at": "2026-12-06T18:39:09Z",
+      "text": "Risky Challenge  Gussun Oyoyo 1993  Irem KAN&#39;s Co., Ltd..",
+      "author": "EL FICHO ARCADE ",
+      "url": "https://www.youtube.com/watch?v=K8ZJpbJJJYk",
+      "posted_at": "2026-12-08T02:05:03Z",
       "lang": "",
-      "video_title": "Igwe oyoyo #viralshort everyone #fyp",
+      "video_title": "Risky Challenge  Gussun Oyoyo 1993  Irem KAN&#39;s Co., Ltd..",
       "kind": "video_title"
     },
     {
       "source": "youtube",
-      "text": "This reminds us that the olden never lacked instruments #dance #uyo #oyoyo",
-      "author": "Chiamaka Nnosiri",
-      "url": "https://www.youtube.com/watch?v=5qHei5RWFYY",
-      "posted_at": "2026-12-06T15:12:11Z",
+      "text": "Tribute to a our Royal Father,  HRM Oba Engr. Enoch Ademola Akinyemi- Oyoyo Il Owa Ooye Imesi Ile. ",
+      "author": "Telemi Reality Channel",
+      "url": "https://www.youtube.com/watch?v=ADbCYrMgy9I",
+      "posted_at": "2026-12-08T00:20:46Z",
       "lang": "",
-      "video_title": "This reminds us that the olden never lacked instruments #dance #uyo #oyoyo",
+      "video_title": "Tribute to a our Royal Father,  HRM Oba Engr. Enoch Ademola Akinyemi- Oyoyo Il Owa Ooye Imesi Ile. ",
       "kind": "video_title"
+    },
+    {
+      "source": "youtube",
+      "text": "#happyfamily #shorts #video #oksin #youtube #funny #viral #comedy #osun2026 #memes #opebi #oyoyo",
+      "author": "Udo obong Daily Vlog",
+      "url": "https://www.youtube.com/watch?v=yb5_WRz4xw0",
+      "posted_at": "2026-12-07T16:51:05Z",
+      "lang": "",
+      "video_title": "#happyfamily #shorts #video #oksin #youtube #funny #viral #comedy #osun2026 #memes #opebi #oyoyo",
+      "kind": "video_title"
+    },
+    {
+      "source": "youtube",
+      "text": "🇳🇬 Oliver de Coque - Nne Bu Oyoyo ( El Cinturón Palenquero ) - Sonido Long Play HD ",
+      "author": "EL BUNKER DE LA MUSICA VETERANA",
+      "url": "https://www.youtube.com/watch?v=vAlPsNu_Ndk",
+      "posted_at": "2026-12-07T14:41:02Z",
+      "lang": "",
+      "video_title": "🇳🇬 Oliver de Coque - Nne Bu Oyoyo ( El Cinturón Palenquero ) - Sonido Long Play HD ",
+      "kind": "video_title"
+    },
+    {
+      "source": "bluesky",
+      "text": "全部ポップコーンに消える　オヨヨ",
+      "author": "@staruto.bsky.social",
+      "url": "https://bsky.app/profile/staruto.bsky.social/post/3n43cqe3cu227",
+      "posted_at": "2026-12-07T12:14:58.043Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "己の使えなさにオヨヨ〜ンとなりつつ、意味わかんねえフォローをされてうるせ〜ッ俺に話しかけるんじゃね〜ッッありがと〜〜ッッッとなる日でした",
+      "author": "@okinahiro.bsky.social",
+      "url": "https://bsky.app/profile/okinahiro.bsky.social/post/3n436vzcoak2f",
+      "posted_at": "2026-12-07T11:06:34.546Z",
+      "lang": "ja"
+    },
+    {
+      "source": "youtube",
+      "text": "Bash Oyoyo",
+      "author": "FW Tune - Topic",
+      "url": "https://www.youtube.com/watch?v=dR6L61-cVVw",
+      "posted_at": "2026-12-07T10:01:18Z",
+      "lang": "",
+      "video_title": "Bash Oyoyo",
+      "kind": "video_title"
+    },
+    {
+      "source": "bluesky",
+      "text": "低気圧でここしばらくぼんやりと頭痛です…ｵﾖﾖ",
+      "author": "@mincminc.bsky.social",
+      "url": "https://bsky.app/profile/mincminc.bsky.social/post/3n42zxklmbk2m",
+      "posted_at": "2026-12-07T09:37:57.644Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "葛根湯が不味すぎて泣いてるｵﾖﾖ",
+      "author": "@bascosann.bsky.social",
+      "url": "https://bsky.app/profile/bascosann.bsky.social/post/3n42mx4az6s2r",
+      "posted_at": "2026-12-07T05:45:04.947Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "ジャンプラ更新分のSPY×FAMILYでちょっと泣いたｵﾖﾖ",
+      "author": "@ebikawa.bsky.social",
+      "url": "https://bsky.app/profile/ebikawa.bsky.social/post/3n42ayhitck2w",
+      "posted_at": "2026-12-07T02:11:02.650Z",
+      "lang": "ja"
     },
     {
       "source": "bluesky",
@@ -34,26 +112,6 @@
       "url": "https://bsky.app/profile/samdamotsu.bsky.social/post/3n3yztl6xuk2k",
       "posted_at": "2026-12-06T14:30:23.447Z",
       "lang": "ja"
-    },
-    {
-      "source": "youtube",
-      "text": "Oyoyo mammam 🤩🌎💯",
-      "author": "Yuzbee baba ",
-      "url": "https://www.youtube.com/watch?v=JlGHhyzzqUs",
-      "posted_at": "2026-12-06T14:24:12Z",
-      "lang": "",
-      "video_title": "Oyoyo mammam 🤩🌎💯",
-      "kind": "video_title"
-    },
-    {
-      "source": "youtube",
-      "text": "Ogbono sup #goviral #food #reels #explore #oyoyo #like #reels #reelscreator #instaliker #explorefeed",
-      "author": "CIZ MEDIA TV",
-      "url": "https://www.youtube.com/watch?v=SiBvuv0YgOY",
-      "posted_at": "2026-12-06T05:52:56Z",
-      "lang": "",
-      "video_title": "Ogbono sup #goviral #food #reels #explore #oyoyo #like #reels #reelscreator #instaliker #explorefeed",
-      "kind": "video_title"
     },
     {
       "source": "bluesky",
@@ -70,16 +128,6 @@
       "url": "https://bsky.app/profile/sz7z.bsky.social/post/3n3xfcksvdk26",
       "posted_at": "2026-12-05T22:50:18.844Z",
       "lang": "ja"
-    },
-    {
-      "source": "youtube",
-      "text": "OYOYO Amadu babba kaita ",
-      "author": "Muhd Aliyu KT",
-      "url": "https://www.youtube.com/watch?v=UMAia4Hcm-Q",
-      "posted_at": "2026-12-05T20:43:45Z",
-      "lang": "",
-      "video_title": "OYOYO Amadu babba kaita ",
-      "kind": "video_title"
     },
     {
       "source": "bluesky",
@@ -103,54 +151,6 @@
       "author": "@gmtn1.bsky.social",
       "url": "https://bsky.app/profile/gmtn1.bsky.social/post/3n3v4voihy2gc",
       "posted_at": "2026-12-05T01:14:36.243Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "ラフ画を積んでるラックを片付けようと思ったら、今年に入ってからの一次創作設定画がめちゃ出てきてて、デジタルに起こしてないアナログは今年だけの量でも案外沢山描いてたんだなと思って、結局当初の予定より物量片づけられませんでした。ｵﾖﾖ.......",
-      "author": "@alkimachiaiichi.bsky.social",
-      "url": "https://bsky.app/profile/alkimachiaiichi.bsky.social/post/3n3twd3ckkk2z",
-      "posted_at": "2026-12-04T13:44:11.645Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "まだチラ見しかしてないから何が入ってて何が必要なのか分からないでｺﾞﾝｽ…😭\n\nえーーーん何から何まで頂きまくっててほんま申し訳ない……😭💦ほんまありがとうございます……ｵﾖﾖ……",
-      "author": "@gekiosub13000.bsky.social",
-      "url": "https://bsky.app/profile/gekiosub13000.bsky.social/post/3n3ttxh3fxk26",
-      "posted_at": "2026-12-04T13:01:52.347Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "マルミケ〜っこの間夢に出てきた気がする、短すぎる尻尾をメトロノームのように忙しなく振ってた猫よ…オヨヨ…",
-      "author": "@okinahiro.bsky.social",
-      "url": "https://bsky.app/profile/okinahiro.bsky.social/post/3n3trguz6m22f",
-      "posted_at": "2026-12-04T12:16:49.755Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "オヨヨ⋯保険っていざがないとただの出費だし、いざが起きて内容が内容だとお金でないから難しい商品\nたくさん入ってると管理も大変だし⋯😭入ってくれる方にはわかりやすくしたいのに⋯😭",
-      "author": "@staruto.bsky.social",
-      "url": "https://bsky.app/profile/staruto.bsky.social/post/3n3tmj7e6nk2r",
-      "posted_at": "2026-12-04T10:48:38.148Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "このカノンちゃんどうやって塗ったんだってくらい上手く塗れてる…今この塗り出来ない…ｵﾖﾖ…",
-      "author": "@0304yama.bsky.social",
-      "url": "https://bsky.app/profile/0304yama.bsky.social/post/3n3tilpnnls23",
-      "posted_at": "2026-12-04T09:38:27.846Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "オヨヨ（フルークさんに寄り添う",
-      "author": "@staruto.bsky.social",
-      "url": "https://bsky.app/profile/staruto.bsky.social/post/3n3t2l47jw22w",
-      "posted_at": "2026-12-04T05:27:34.244Z",
       "lang": "ja"
     },
     {
