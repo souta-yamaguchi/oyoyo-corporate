@@ -1,12 +1,74 @@
 {
-  "updated_at": "2026-12-12T10:51:19+00:00",
-  "count": 27,
+  "updated_at": "2026-12-13T08:56:42+00:00",
+  "count": 28,
   "sources": {
     "bluesky": 12,
-    "youtube": 9,
+    "youtube": 10,
     "mastodon": 6
   },
   "items": [
+    {
+      "source": "bluesky",
+      "text": "ベーシストごっこ楽しすぎるのに、自分のビジュアルがゴミすぎる  ベーシストごっこをやるなら、片目が隠れたハーフアップの黒ジェルネイルオールブラックコーデが似合う人間になるべきなのではないか？150cmだから無理だよ  オヨヨ…(ないちゃった！)",
+      "author": "@ntktr.bsky.social",
+      "url": "https://bsky.app/profile/ntktr.bsky.social/post/3n4jwaaj3u22m",
+      "posted_at": "2026-12-13T07:41:09.242Z",
+      "lang": "ja"
+    },
+    {
+      "source": "youtube",
+      "text": "TUNA BAYA WAKAR DAN FAZA OYOYO SAMA&#39;ILA NPI FOR RES 2023",
+      "author": "Dankuchi Tv",
+      "url": "https://www.youtube.com/watch?v=vq1-2z5ewAg",
+      "posted_at": "2026-12-13T07:14:30Z",
+      "lang": "",
+      "video_title": "TUNA BAYA WAKAR DAN FAZA OYOYO SAMA&#39;ILA NPI FOR RES 2023",
+      "kind": "video_title"
+    },
+    {
+      "source": "bluesky",
+      "text": "パーフェクトな目玉焼きができてゴキゲン🎶になってたらコミティアが大変なことになっていた…ｵﾖﾖ",
+      "author": "@mzroas.bsky.social",
+      "url": "https://bsky.app/profile/mzroas.bsky.social/post/3n4jmrigrw22q",
+      "posted_at": "2026-12-13T04:51:49.845Z",
+      "lang": "ja"
+    },
+    {
+      "source": "youtube",
+      "text": "Zoku Gussun Oyoyo - Sony PlayStation - Intro &amp; Title Screen",
+      "author": "Video Game Intros and Title Screens",
+      "url": "https://www.youtube.com/watch?v=kjWM3AiROZ8",
+      "posted_at": "2026-12-13T04:36:20Z",
+      "lang": "",
+      "video_title": "Zoku Gussun Oyoyo - Sony PlayStation - Intro &amp; Title Screen",
+      "kind": "video_title"
+    },
+    {
+      "source": "bluesky",
+      "text": "j0j0アニにおけるネトフリくんの言語選択、英語と日本語しかなかった記憶があったので韓国版観せてくれよ〜😭オヨヨ…て悲しみのポストをする素振りしながら確認しに行ったら全然そんなこと無かった　\n記憶違いだったのだろうか",
+      "author": "@otntnbaybridge.bsky.social",
+      "url": "https://bsky.app/profile/otntnbaybridge.bsky.social/post/3n4jaytxxb22j",
+      "posted_at": "2026-12-13T01:21:12.542Z",
+      "lang": "ja"
+    },
+    {
+      "source": "youtube",
+      "text": "never do ooo #comedy #isookotv #funny #lifeisbutadream #duet #ogbonowithokro #memes #oyoyo #olowo",
+      "author": "Official_papaC",
+      "url": "https://www.youtube.com/watch?v=JMPeCplGTvw",
+      "posted_at": "2026-12-12T22:17:46Z",
+      "lang": "",
+      "video_title": "never do ooo #comedy #isookotv #funny #lifeisbutadream #duet #ogbonowithokro #memes #oyoyo #olowo",
+      "kind": "video_title"
+    },
+    {
+      "source": "bluesky",
+      "text": "えええ！カキカキさん！！😱カキカキさん火傷大丈夫ですか！？😱水ぶくれまでできるのって結構大怪我じゃないですか💦あたしもズキズキ…ヒビ入ってないか怖くて、長距離歩くし長時間立つのにって真っ先にイベントのことが頭に浮かびます😱もうほんと静かに慎ましく生活をして…当日迎えましょうお互いに😭オヨヨ　カキカキさんも本当にお大事になさってください😢",
+      "author": "@komamura-04.bsky.social",
+      "url": "https://bsky.app/profile/komamura-04.bsky.social/post/3n4hs4sarn22e",
+      "posted_at": "2026-12-12T11:22:19.441Z",
+      "lang": "ja"
+    },
     {
       "source": "bluesky",
       "text": "線とシルエットがすべてを物語ってるので自分の絵がお前絵下手だよってずっと言ってくる…ｵﾖﾖ…絵描いてごめんなさい…",
@@ -42,16 +104,6 @@
       "url": "https://bsky.app/profile/po0oni.bsky.social/post/3n4fm2meqlk2r",
       "posted_at": "2026-12-11T14:28:22.251Z",
       "lang": "ja"
-    },
-    {
-      "source": "youtube",
-      "text": "onye uwa mb #comedy #isookotv #funny #lifeisbutadream #duet #ogbonowithokro #memes #oyoyo",
-      "author": "Official_papaC",
-      "url": "https://www.youtube.com/watch?v=lKP1b1-t0wI",
-      "posted_at": "2026-12-11T11:43:59Z",
-      "lang": "",
-      "video_title": "onye uwa mb #comedy #isookotv #funny #lifeisbutadream #duet #ogbonowithokro #memes #oyoyo",
-      "kind": "video_title"
     },
     {
       "source": "youtube",
@@ -106,16 +158,6 @@
       "kind": "video_title"
     },
     {
-      "source": "youtube",
-      "text": "OYOYO MUKE JAKADA",
-      "author": "Dahiru hikima TV",
-      "url": "https://www.youtube.com/watch?v=_Dk2USBncK8",
-      "posted_at": "2026-12-11T07:30:08Z",
-      "lang": "",
-      "video_title": "OYOYO MUKE JAKADA",
-      "kind": "video_title"
-    },
-    {
       "source": "bluesky",
       "text": "オヨヨ疲れたオヨヨ",
       "author": "@taiyakids-rgg.bsky.social",
@@ -129,38 +171,6 @@
       "author": "@chomoncha.bsky.social",
       "url": "https://bsky.app/profile/chomoncha.bsky.social/post/3n4cxcwfazc2u",
       "posted_at": "2026-12-10T13:11:54.846Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "しかし観プロさんが絶対AI生成の告知ビジュアル出しててｵﾖﾖ〜(T . T)",
-      "author": "@tksmpoodle.bsky.social",
-      "url": "https://bsky.app/profile/tksmpoodle.bsky.social/post/3n4cu4ahwp22o",
-      "posted_at": "2026-12-10T12:14:29.148Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "お大事になさってください…( ´:ω:` )ｵﾖﾖ",
-      "author": "@mikadukisakura.bsky.social",
-      "url": "https://bsky.app/profile/mikadukisakura.bsky.social/post/3n4crfeix722c",
-      "posted_at": "2026-12-10T11:25:54.943Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "thinking about how insane oyoyo-sensei went for this haunting panel~ teehee~\n#bsd #bsdgaiden",
-      "author": "@phryn.bsky.social",
-      "url": "https://bsky.app/profile/phryn.bsky.social/post/3n4cllct5uc2y",
-      "posted_at": "2026-12-10T09:41:53.840Z",
-      "lang": "en"
-    },
-    {
-      "source": "bluesky",
-      "text": "定期的に表皮がピリピリしたり疼痛があったりしてｵﾖﾖ…と思っているんだけど、痛いだけで何にも支障がないからどうしたもんかねって感じ…",
-      "author": "@mtk-hn.bsky.social",
-      "url": "https://bsky.app/profile/mtk-hn.bsky.social/post/3n4cfhat7nc2v",
-      "posted_at": "2026-12-10T07:52:12.543Z",
       "lang": "ja"
     },
     {
