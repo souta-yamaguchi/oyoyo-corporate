@@ -1,12 +1,60 @@
 {
-  "updated_at": "2026-12-15T15:11:46+00:00",
+  "updated_at": "2026-12-16T09:23:46+00:00",
   "count": 28,
   "sources": {
-    "youtube": 10,
     "bluesky": 12,
+    "youtube": 10,
     "mastodon": 6
   },
   "items": [
+    {
+      "source": "bluesky",
+      "text": "則「腰をやった…イッタタタタ！！」\n加「オタ芸やるからだろ…自業自得だよ」\n大和「主にも湿布貼ったよ、おじいちゃんも貼っておけって湿布持たされた」\n加「主、早く治るといいけど」\n則「対応に差があるぞ…オヨヨ」\n大和「さっさと貼っちゃって。はい清、湿布」\n加「へ」\n則「頼んだぞ」服ペロッ\n加（え、え、じじいが服を…背中大きい！筋肉すごいついてる！安心感あるな…いや貼らないと、二振りだけなら抱きついて…何考えてんだ！！さっさと貼って元に戻させ…もったいない…いやいや邪念は吹き飛ばせでもまだ見てたい…ああああ）\n加「ｱｷﾞｬ」\n大和「清が倒れた！！」\n則「何故！？」",
+      "author": "@koshikikaki.bsky.social",
+      "url": "https://bsky.app/profile/koshikikaki.bsky.social/post/3n4riz73sgk2h",
+      "posted_at": "2026-12-16T08:05:55.340Z",
+      "lang": "ja"
+    },
+    {
+      "source": "youtube",
+      "text": "Oyoyo Lado Oyoyo Lado Oyoyo Lado",
+      "author": "Aminu m Yusuf TV",
+      "url": "https://www.youtube.com/watch?v=cAFduUjiFEE",
+      "posted_at": "2026-12-16T06:23:56Z",
+      "lang": "",
+      "video_title": "Oyoyo Lado Oyoyo Lado Oyoyo Lado",
+      "kind": "video_title"
+    },
+    {
+      "source": "youtube",
+      "text": "(OYOYO A,P,C ) SABUWAR WAKAR | DAUDA KAHUTU RARARA - OFFICIAL VIDEO - 2026 #hausamusic#africanmovies",
+      "author": "Sarkin Wakar Hausa",
+      "url": "https://www.youtube.com/watch?v=7-CrDKU5UyE",
+      "posted_at": "2026-12-16T00:53:43Z",
+      "lang": "",
+      "video_title": "(OYOYO A,P,C ) SABUWAR WAKAR | DAUDA KAHUTU RARARA - OFFICIAL VIDEO - 2026 #hausamusic#africanmovies",
+      "kind": "video_title"
+    },
+    {
+      "source": "youtube",
+      "text": "OYOYO MAMA ❤️ | A Beautiful Celebration of Mothers | Sweet African Makossa Music 2026",
+      "author": "Afrovibes",
+      "url": "https://www.youtube.com/watch?v=1j3Qsd8_YtU",
+      "posted_at": "2026-12-15T18:15:22Z",
+      "lang": "",
+      "video_title": "OYOYO MAMA ❤️ | A Beautiful Celebration of Mothers | Sweet African Makossa Music 2026",
+      "kind": "video_title"
+    },
+    {
+      "source": "youtube",
+      "text": "OYOYO PEPPER RICE(New Movie)~ EKENE UMENWA, ANAEKWE AMAECHI latest 2026 Nigerian Movies",
+      "author": "SUNYRICHY NOLLYMOVIES2",
+      "url": "https://www.youtube.com/watch?v=V0UKQBdJ71g",
+      "posted_at": "2026-12-15T16:00:14Z",
+      "lang": "",
+      "video_title": "OYOYO PEPPER RICE(New Movie)~ EKENE UMENWA, ANAEKWE AMAECHI latest 2026 Nigerian Movies",
+      "kind": "video_title"
+    },
     {
       "source": "youtube",
       "text": "OYOYO PEPPER RICE - EKENE UMENWA NEW MOVIE 2026 (DMP)",
@@ -19,32 +67,12 @@
     },
     {
       "source": "youtube",
-      "text": "Oyoyo for Jesus #gospelmusic #endtimemessagesongs #worshipmusic @endtimearkofsafety",
-      "author": "Pastor Paul Chidiebera",
-      "url": "https://www.youtube.com/watch?v=GRI632H1Zuc",
-      "posted_at": "2026-12-15T14:52:28Z",
+      "text": "“OBI! OYOYO!” Bauchi Crowd Erupts as Peter Obi and Kwankwaso Arrive!",
+      "author": "DDM TV",
+      "url": "https://www.youtube.com/watch?v=DtWSnj7MiSo",
+      "posted_at": "2026-12-15T12:06:41Z",
       "lang": "",
-      "video_title": "Oyoyo for Jesus #gospelmusic #endtimemessagesongs #worshipmusic @endtimearkofsafety",
-      "kind": "video_title"
-    },
-    {
-      "source": "youtube",
-      "text": "OYOYO PEPPER RICE - EKENE UMENWA NEW NOLLYWOOD MOVIE 2026 (MFA)",
-      "author": "YOUTUBE EPIC MOVIES",
-      "url": "https://www.youtube.com/watch?v=T1hQHVKxCOc",
-      "posted_at": "2026-12-15T14:51:51Z",
-      "lang": "",
-      "video_title": "OYOYO PEPPER RICE - EKENE UMENWA NEW NOLLYWOOD MOVIE 2026 (MFA)",
-      "kind": "video_title"
-    },
-    {
-      "source": "youtube",
-      "text": "Obi Oyoyo",
-      "author": "Mazzi Himself",
-      "url": "https://www.youtube.com/watch?v=dV5XBjyV7dc",
-      "posted_at": "2026-12-15T12:46:05Z",
-      "lang": "",
-      "video_title": "Obi Oyoyo",
+      "video_title": "“OBI! OYOYO!” Bauchi Crowd Erupts as Peter Obi and Kwankwaso Arrive!",
       "kind": "video_title"
     },
     {
@@ -70,16 +98,6 @@
       "url": "https://bsky.app/profile/shiroru.bsky.social/post/3n4oxcngitccg",
       "posted_at": "2026-12-15T07:43:42.741Z",
       "lang": "ja"
-    },
-    {
-      "source": "youtube",
-      "text": "Oyoyo Lado Oyoyo Lado",
-      "author": "Aminu m Yusuf TV",
-      "url": "https://www.youtube.com/watch?v=Vw7earxAAOU",
-      "posted_at": "2026-12-15T06:31:10Z",
-      "lang": "",
-      "video_title": "Oyoyo Lado Oyoyo Lado",
-      "kind": "video_title"
     },
     {
       "source": "bluesky",
@@ -146,14 +164,6 @@
       "lang": ""
     },
     {
-      "source": "bluesky",
-      "text": "次やらなきゃな原稿って何……ｵﾖﾖ",
-      "author": "@flower9696.bsky.social",
-      "url": "https://bsky.app/profile/flower9696.bsky.social/post/3n4lul6jhus2s",
-      "posted_at": "2026-12-14T02:16:48.048Z",
-      "lang": "ja"
-    },
-    {
       "source": "youtube",
       "text": "Believe in God song by prophet Samuel oyoyo",
       "author": " Comfort tv",
@@ -191,16 +201,6 @@
       "posted_at": "2026-11-07T23:30:02Z",
       "lang": "",
       "video_title": "20261007　ｵﾖﾖがｵｾﾛ！　#及川雅貴　#投球練習　ｵｰﾛﾗﾋﾞｼﾞｮﾝ演出　#shorts　10回表　阪神ﾀｲｶﾞｰｽ＠阪神甲子園球場･ﾚﾌﾄ外野",
-      "kind": "video_title"
-    },
-    {
-      "source": "youtube",
-      "text": "20261007　及川雅貴が登板！ｵﾖﾖ　10回表　広島東洋ｶｰﾌﾟ　攻撃前の3連＠阪神甲子園球場･ﾚﾌﾄ外野",
-      "author": "ﾐﾆﾁ",
-      "url": "https://www.youtube.com/watch?v=AxND9TAO3c0",
-      "posted_at": "2026-11-06T02:30:12Z",
-      "lang": "",
-      "video_title": "20261007　及川雅貴が登板！ｵﾖﾖ　10回表　広島東洋ｶｰﾌﾟ　攻撃前の3連＠阪神甲子園球場･ﾚﾌﾄ外野",
       "kind": "video_title"
     },
     {
