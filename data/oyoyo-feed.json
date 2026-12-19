@@ -1,12 +1,96 @@
 {
-  "updated_at": "2026-12-18T00:05:24+00:00",
+  "updated_at": "2026-12-19T00:02:34+00:00",
   "count": 28,
   "sources": {
-    "bluesky": 12,
     "youtube": 10,
+    "bluesky": 12,
     "mastodon": 6
   },
   "items": [
+    {
+      "source": "youtube",
+      "text": "Gussun Oyoyo-S (1996) - Sega Saturn",
+      "author": "Retro Games Hunt",
+      "url": "https://www.youtube.com/watch?v=5OOqCtW9-9M",
+      "posted_at": "2026-12-18T20:32:37Z",
+      "lang": "",
+      "video_title": "Gussun Oyoyo-S (1996) - Sega Saturn",
+      "kind": "video_title"
+    },
+    {
+      "source": "youtube",
+      "text": "AUTAN FADIMA OYOYO DA FADIMA OYOYO DA FADIMA",
+      "author": "S_AUTAN_FADIMA _TV",
+      "url": "https://www.youtube.com/watch?v=63UwGNhEx5s",
+      "posted_at": "2026-12-18T18:37:34Z",
+      "lang": "",
+      "video_title": "AUTAN FADIMA OYOYO DA FADIMA OYOYO DA FADIMA",
+      "kind": "video_title"
+    },
+    {
+      "source": "bluesky",
+      "text": "剣盾のキャラクリが楽しくてSVのモチベがｵﾖﾖになっており　未だに山で親友待たせてる",
+      "author": "@14llenoix.bsky.social",
+      "url": "https://bsky.app/profile/14llenoix.bsky.social/post/3n4x53777ms2t",
+      "posted_at": "2026-12-18T13:48:13.142Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "個人のランキングがチキチキ！育成泥沼選手権になっている　今のところ首位はラダマンティスです　オヨヨ〜",
+      "author": "@t4-0486.bsky.social",
+      "url": "https://bsky.app/profile/t4-0486.bsky.social/post/3n4x36qtfok2a",
+      "posted_at": "2026-12-18T13:14:25.254Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "家族がまた入院でオヨヨ……😢",
+      "author": "@meat-good-by.bsky.social",
+      "url": "https://bsky.app/profile/meat-good-by.bsky.social/post/3n4wq3362js27",
+      "posted_at": "2026-12-18T09:55:30.441Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "場内の混雑ｺﾜｲのもあってｵﾖﾖ…\nあとは電車がねえ…\nめちゃくちゃ混んでるとストレスで更年期の汗が止まらなくなっちゃってェ…\n夫が一緒ならクルマ出してもらう手もあるんですが\n中山の地下通路しかり府中のフジビューウォークしかりあの辺を歩くのも醍醐味じゃないですか…",
+      "author": "@rkgkfrg.bsky.social",
+      "url": "https://bsky.app/profile/rkgkfrg.bsky.social/post/3n4wphey5ws22",
+      "posted_at": "2026-12-18T09:44:28.244Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "友達と友達で見て欲しいんだけど権利譲渡もできないらしい　自席を手放せと……？オヨヨ……",
+      "author": "@yuuharu.bsky.social",
+      "url": "https://bsky.app/profile/yuuharu.bsky.social/post/3n4wnmjbspk26",
+      "posted_at": "2026-12-18T09:11:34.046Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "だいぶガタがきてるもんな･･･オヨヨ",
+      "author": "@nassan-sunsun.bsky.social",
+      "url": "https://bsky.app/profile/nassan-sunsun.bsky.social/post/3n4widfgmdk2s",
+      "posted_at": "2026-12-18T07:36:59.248Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "というか、前から飲んでたけど、仕事してたときはなんとか食らいつけてたけど\n\n仕事辞めたらもう体が動かないってことかもしれない\n\nおおニンゲンよ、おろかな社会動物よ(オヨヨ)",
+      "author": "@imori30rou.bsky.social",
+      "url": "https://bsky.app/profile/imori30rou.bsky.social/post/3n4weaglxas23",
+      "posted_at": "2026-12-18T06:23:45.246Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "ｵﾖﾖ…双子……",
+      "author": "@kngaai.bsky.social",
+      "url": "https://bsky.app/profile/kngaai.bsky.social/post/3n4w2riyp7c2g",
+      "posted_at": "2026-12-18T03:34:20.242Z",
+      "lang": "ja"
+    },
     {
       "source": "bluesky",
       "text": "今日は寝坊して余裕ないので🩷とRPだけで……ｵﾖﾖ……（泣）\n\n今夜は寝たくないし午前中も眠くなりたくないのでふーとで俺が寝そうな時に殴ってくれる人募集します…",
@@ -40,22 +124,6 @@
       "lang": "ja"
     },
     {
-      "source": "bluesky",
-      "text": "仕事触らなかったかといえば嘘にはなるんだけど昨日1日休んじゃったからほんまにやる気ないなってて困る ｵﾖﾖ",
-      "author": "@boxhakota.bsky.social",
-      "url": "https://bsky.app/profile/boxhakota.bsky.social/post/3n4utos5gss2o",
-      "posted_at": "2026-12-17T15:54:53.150Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "ミルネージュを食べるちゃそ\n冬限定だとまだ知らないちゃそ\n春先に店から姿を消したミルネージュにオヨヨ？となるちゃそ",
-      "author": "@v4gzj.bsky.social",
-      "url": "https://bsky.app/profile/v4gzj.bsky.social/post/3n4uk2v7vb22q",
-      "posted_at": "2026-12-17T13:02:41.643Z",
-      "lang": "ja"
-    },
-    {
       "source": "youtube",
       "text": "God Of Ark God of Ebenezer oyoyo Oyoyoho #ebenezerchurch  #oyoyo @endtimearkofsafety",
       "author": "Pastor Paul Chidiebera",
@@ -76,38 +144,6 @@
       "kind": "video_title"
     },
     {
-      "source": "bluesky",
-      "text": "あの始業式の日に帰りたい…オヨヨ…🥺",
-      "author": "@ssm-ssmssm.bsky.social",
-      "url": "https://bsky.app/profile/ssm-ssmssm.bsky.social/post/3n4u5ugibwk2r",
-      "posted_at": "2026-12-17T09:24:21.144Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "来年度は心穏やかに過ごせる配属先だと助かるけど同期産休でいないからな……悲し……ｵﾖﾖ……",
-      "author": "@otoki.bsky.social",
-      "url": "https://bsky.app/profile/otoki.bsky.social/post/3n4tmq4ggts2k",
-      "posted_at": "2026-12-17T04:17:42.052Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "5月①表紙と背景塗ったら終わりの域にまで来てしまい、オヨヨ…寝かせときたいかも　あわよくばページ増やしたいしね　薄いもん本文14て…薄いよね　オオ　考えますね\n5月② 進まん　なぜなら完成原稿の書き直しでネームから切ってるから頭がまわんねえの！私って下書きがあると書けないタイプ\n8月（！？）プロットがあります　今めっちゃコレやりたい　煩悩に塗れており、助けて",
-      "author": "@tya-b.bsky.social",
-      "url": "https://bsky.app/profile/tya-b.bsky.social/post/3n4tmod2jt22c",
-      "posted_at": "2026-12-17T04:16:41.941Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "いつもukaケンザン置いてるとこにマグカップがあったからｵﾖﾖ？まさか？とシンク見たらケンザンが水に浸けられてた逆や笑う笑う笑うーあはははあはははあはははー",
-      "author": "@shoimada.bsky.social",
-      "url": "https://bsky.app/profile/shoimada.bsky.social/post/3n4tang7qg22q",
-      "posted_at": "2026-12-17T00:41:26.243Z",
-      "lang": "ja"
-    },
-    {
       "source": "youtube",
       "text": "(OYOYO A,P,C ) SABUWAR WAKAR | DAUDA KAHUTU RARARA - OFFICIAL VIDEO - 2026 #hausamusic#africanmovies",
       "author": "Sarkin Wakar Hausa",
@@ -119,24 +155,6 @@
     },
     {
       "source": "youtube",
-      "text": "OYOYO ❤️ | Emotional Afrobeat Instrumental 2026 | Sweet Melodic Afrobeat Type Beat | Free Beat",
-      "author": "BIGPRO",
-      "url": "https://www.youtube.com/watch?v=zouCbDgD774",
-      "posted_at": "2026-12-16T17:35:36Z",
-      "lang": "",
-      "video_title": "OYOYO ❤️ | Emotional Afrobeat Instrumental 2026 | Sweet Melodic Afrobeat Type Beat | Free Beat",
-      "kind": "video_title"
-    },
-    {
-      "source": "bluesky",
-      "text": "眉毛ブチ抜かれて(※眉サロ)襟足は肌ごと行かれる日　かわいそう\n眉サロは前の担当の方が辞められてしまって…オヨヨ…プチ拷問になっちゃったにょ…",
-      "author": "@syakewa.bsky.social",
-      "url": "https://bsky.app/profile/syakewa.bsky.social/post/3n4sf3xjvtk2i",
-      "posted_at": "2026-12-16T16:28:29.543Z",
-      "lang": "ja"
-    },
-    {
-      "source": "youtube",
       "text": "オヨヨ",
       "author": "湯浦ゆらちゃん☀️",
       "url": "https://www.youtube.com/watch?v=AOY-_-JWIfo",
@@ -144,24 +162,6 @@
       "lang": "",
       "video_title": "オヨヨ",
       "kind": "video_title"
-    },
-    {
-      "source": "youtube",
-      "text": "OUT NOW... OYOYO PEPPER RICE SHOWING NOW. #shorts #shortvideo #trending #viral",
-      "author": "SUNYRICHY NOLLYMOVIES2",
-      "url": "https://www.youtube.com/watch?v=vwoi7LuOffQ",
-      "posted_at": "2026-12-16T12:45:17Z",
-      "lang": "",
-      "video_title": "OUT NOW... OYOYO PEPPER RICE SHOWING NOW. #shorts #shortvideo #trending #viral",
-      "kind": "video_title"
-    },
-    {
-      "source": "bluesky",
-      "text": "則「腰をやった…イッタタタタ！！」\n加「オタ芸やるからだろ…自業自得だよ」\n大和「主にも湿布貼ったよ、おじいちゃんも貼っておけって湿布持たされた」\n加「主、早く治るといいけど」\n則「対応に差があるぞ…オヨヨ」\n大和「さっさと貼っちゃって。はい清、湿布」\n加「へ」\n則「頼んだぞ」服ペロッ\n加（え、え、じじいが服を…背中大きい！筋肉すごいついてる！安心感あるな…いや貼らないと、二振りだけなら抱きついて…何考えてんだ！！さっさと貼って元に戻させ…もったいない…いやいや邪念は吹き飛ばせでもまだ見てたい…ああああ）\n加「ｱｷﾞｬ」\n大和「清が倒れた！！」\n則「何故！？」",
-      "author": "@koshikikaki.bsky.social",
-      "url": "https://bsky.app/profile/koshikikaki.bsky.social/post/3n4riz73sgk2h",
-      "posted_at": "2026-12-16T08:05:55.340Z",
-      "lang": "ja"
     },
     {
       "source": "youtube",
@@ -195,12 +195,12 @@
     },
     {
       "source": "youtube",
-      "text": "Between Politicians &amp; Our Sportsmen, Who Deserve Pension Pass?  | Evening Oyoyo with EX2DP #Shorts",
-      "author": "Wazobia FM",
-      "url": "https://www.youtube.com/watch?v=x8gmBWHsDh0",
-      "posted_at": "2026-12-11T08:53:20Z",
+      "text": "20261007　ｵﾖﾖがｵｾﾛ！　#及川雅貴　#投球練習　ｵｰﾛﾗﾋﾞｼﾞｮﾝ演出　#shorts　10回表　阪神ﾀｲｶﾞｰｽ＠阪神甲子園球場･ﾚﾌﾄ外野",
+      "author": "ﾐﾆﾁ",
+      "url": "https://www.youtube.com/watch?v=KwbPvBfyeMU",
+      "posted_at": "2026-11-07T23:30:02Z",
       "lang": "",
-      "video_title": "Between Politicians &amp; Our Sportsmen, Who Deserve Pension Pass?  | Evening Oyoyo with EX2DP #Shorts",
+      "video_title": "20261007　ｵﾖﾖがｵｾﾛ！　#及川雅貴　#投球練習　ｵｰﾛﾗﾋﾞｼﾞｮﾝ演出　#shorts　10回表　阪神ﾀｲｶﾞｰｽ＠阪神甲子園球場･ﾚﾌﾄ外野",
       "kind": "video_title"
     },
     {
