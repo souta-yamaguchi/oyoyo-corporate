@@ -1,12 +1,84 @@
 {
-  "updated_at": "2026-12-27T00:16:38+00:00",
-  "count": 29,
+  "updated_at": "2026-12-28T00:27:58+00:00",
+  "count": 27,
   "sources": {
+    "youtube": 9,
     "bluesky": 12,
-    "youtube": 11,
     "mastodon": 6
   },
   "items": [
+    {
+      "source": "youtube",
+      "text": "OYOYO",
+      "author": "Geoffrey Pogwan - Topic",
+      "url": "https://www.youtube.com/watch?v=Icljp4sd3cc",
+      "posted_at": "2026-12-27T23:24:42Z",
+      "lang": "",
+      "video_title": "OYOYO",
+      "kind": "video_title"
+    },
+    {
+      "source": "youtube",
+      "text": "Oyoyo.Family celebrating the birth of Christ #christmas #shortsfeed #shortsviral #praise #shorts",
+      "author": "The  Elsienick Family ",
+      "url": "https://www.youtube.com/watch?v=d4feFydTSPA",
+      "posted_at": "2026-12-27T15:47:49Z",
+      "lang": "",
+      "video_title": "Oyoyo.Family celebrating the birth of Christ #christmas #shortsfeed #shortsviral #praise #shorts",
+      "kind": "video_title"
+    },
+    {
+      "source": "youtube",
+      "text": "Oyoyo",
+      "author": "Baby Bronia Brianca ",
+      "url": "https://www.youtube.com/watch?v=r-uN2bf6yNo",
+      "posted_at": "2026-12-27T15:27:57Z",
+      "lang": "",
+      "video_title": "Oyoyo",
+      "kind": "video_title"
+    },
+    {
+      "source": "bluesky",
+      "text": "一生寒くて風呂行くの寒い…オヨヨ…\n早く入って寝ないと…",
+      "author": "@2525bnk.bsky.social",
+      "url": "https://bsky.app/profile/2525bnk.bsky.social/post/3n5nuigbaes2w",
+      "posted_at": "2026-12-27T14:45:46.755Z",
+      "lang": "ja"
+    },
+    {
+      "source": "youtube",
+      "text": "oyoyo",
+      "author": "S̤a̤ṳr̤y̤a̤X̤Y̤T̤",
+      "url": "https://www.youtube.com/watch?v=utwfdYVf_wI",
+      "posted_at": "2026-12-27T12:02:56Z",
+      "lang": "",
+      "video_title": "oyoyo",
+      "kind": "video_title"
+    },
+    {
+      "source": "bluesky",
+      "text": "大技は確実にワンパンですね…身体がでかい分、通常モンスターより当たり判定がでかいのてそれも相まってますね…\n予定なければ、土曜夜なら基本空いてるのでいつでも行きます～！むしろ行かせてください😭まだﾜｲﾙｽﾞのフレンドにすらなれていないので…ｵﾖﾖ…",
+      "author": "@eeeniii.bsky.social",
+      "url": "https://bsky.app/profile/eeeniii.bsky.social/post/3n5nkmqsxjc2l",
+      "posted_at": "2026-12-27T11:49:14.290Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "好きな絵描きさんが大変なことになっている……ｵﾖﾖ……と思っていたら自分の🌊BOXにも大時化がきていてｸﾞｷﾞｷﾞになった",
+      "author": "@crema-luce.bsky.social",
+      "url": "https://bsky.app/profile/crema-luce.bsky.social/post/3n5nboi5rws2q",
+      "posted_at": "2026-12-27T09:09:08.846Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "あと慣れてないとスピンして回そうとした方向と違う所に飛んでいくからｵﾖﾖ⁉️ってなる",
+      "author": "@garrettar60m24.bsky.social",
+      "url": "https://bsky.app/profile/garrettar60m24.bsky.social/post/3n5mxhlovdk2f",
+      "posted_at": "2026-12-27T06:06:20.743Z",
+      "lang": "ja"
+    },
     {
       "source": "bluesky",
       "text": "ｵﾖﾖ",
@@ -24,26 +96,6 @@
       "lang": "ja"
     },
     {
-      "source": "youtube",
-      "text": "Oyoyo",
-      "author": "@TheElsienickfamily",
-      "url": "https://www.youtube.com/watch?v=GADUcp15ndM",
-      "posted_at": "2026-12-26T13:04:34Z",
-      "lang": "",
-      "video_title": "Oyoyo. When Ur  family is celebrating bc Christ is born #shortsfeed #christmas #christ #shorts",
-      "kind": "comment"
-    },
-    {
-      "source": "youtube",
-      "text": "Oyoyo. When Ur  family is celebrating bc Christ is born #shortsfeed #christmas #christ #shorts",
-      "author": "The  Elsienick Family ",
-      "url": "https://www.youtube.com/watch?v=GADUcp15ndM",
-      "posted_at": "2026-12-26T12:58:09Z",
-      "lang": "",
-      "video_title": "Oyoyo. When Ur  family is celebrating bc Christ is born #shortsfeed #christmas #christ #shorts",
-      "kind": "video_title"
-    },
-    {
       "source": "bluesky",
       "text": "なんか、なんか普通に申し訳ないよ‼️‼️いや本当に、本当にありがとうございますオヨヨ😭",
       "author": "@douzo-mesiagare.bsky.social",
@@ -58,16 +110,6 @@
       "url": "https://bsky.app/profile/hamuko26.bsky.social/post/3n5l53jtto226",
       "posted_at": "2026-12-26T12:41:41.046Z",
       "lang": "ja"
-    },
-    {
-      "source": "youtube",
-      "text": "Oyoyo Nana Batulah",
-      "author": "Majalisar bege Majalisar bege",
-      "url": "https://www.youtube.com/watch?v=U0sdcQFkowI",
-      "posted_at": "2026-12-26T08:46:55Z",
-      "lang": "",
-      "video_title": "Oyoyo Nana Batulah",
-      "kind": "video_title"
     },
     {
       "source": "youtube",
@@ -96,36 +138,6 @@
       "lang": "ja"
     },
     {
-      "source": "youtube",
-      "text": "OYOYO UMMA ISLAMIC ALBUM ",
-      "author": "DAN WALI Tv",
-      "url": "https://www.youtube.com/watch?v=km7p5km_cII",
-      "posted_at": "2026-12-25T20:09:55Z",
-      "lang": "",
-      "video_title": "OYOYO UMMA ISLAMIC ALBUM ",
-      "kind": "video_title"
-    },
-    {
-      "source": "youtube",
-      "text": "Autan Fadima _ Marhaba oyoyo Fadima _ sabuwar kassidar autan fadima ",
-      "author": "Docta Autan Fadima",
-      "url": "https://www.youtube.com/watch?v=kiC8mXWsKI4",
-      "posted_at": "2026-12-25T15:09:06Z",
-      "lang": "",
-      "video_title": "Autan Fadima _ Marhaba oyoyo Fadima _ sabuwar kassidar autan fadima ",
-      "kind": "video_title"
-    },
-    {
-      "source": "youtube",
-      "text": "OYOYO AL&#39;MASIHU WAKAR SIDI UZAIRU BADAMASI KANO BY FRESH MSK ",
-      "author": "SARWIYYAH TV ",
-      "url": "https://www.youtube.com/watch?v=kGNNqWdIgHk",
-      "posted_at": "2026-12-25T12:28:05Z",
-      "lang": "",
-      "video_title": "OYOYO AL&#39;MASIHU WAKAR SIDI UZAIRU BADAMASI KANO BY FRESH MSK ",
-      "kind": "video_title"
-    },
-    {
       "source": "bluesky",
       "text": "Wiki読んでオヨヨ…となっている　マジで？？？？？？",
       "author": "@ha1subre.bsky.social",
@@ -150,38 +162,6 @@
       "lang": "",
       "video_title": "【ものまね】　 清水ミチコものまね10連発！デビ夫人の「オヨヨ」からクロちゃん「悪いところ教えて」まで",
       "kind": "video_title"
-    },
-    {
-      "source": "bluesky",
-      "text": "もしかして仕事やばいのかしら オヨヨ",
-      "author": "@makokokko.bsky.social",
-      "url": "https://bsky.app/profile/makokokko.bsky.social/post/3n5glmwl3u22g",
-      "posted_at": "2026-12-24T17:18:36.150Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "人を56वのも怖かったし巨人を56वのも怖かったしでも全部やり通したしでお前は一体全体どうして生き残れてｵﾖﾖ脳が",
-      "author": "@senri32ta.bsky.social",
-      "url": "https://bsky.app/profile/senri32ta.bsky.social/post/3n5gihzybn22w",
-      "posted_at": "2026-12-24T16:22:11.242Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "オヨヨ…\n地検が動いた。\nもう地元の怒りマックスなんじゃないか？\n\n面白くなってきたぞ。\n文科相にも圧がかかるんじゃないか？\n\n＃比例定数削減反対\n＃議員定数削減反対\n＃高市排除",
-      "author": "@nonbe2103.bsky.social",
-      "url": "https://bsky.app/profile/nonbe2103.bsky.social/post/3n5g5pjxc7k2q",
-      "posted_at": "2026-12-24T13:09:29.848Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "あかい（オレンジ？）しトサカ似てるし同じタイトルだし、いぬだけにわんちゃんいけるかなって思ったけど違いましたか……\nなんか間違って元投稿消えちゃって、ｵﾖﾖ",
-      "author": "@mariro-o.bsky.social",
-      "url": "https://bsky.app/profile/mariro-o.bsky.social/post/3n5fpfwp3us2m",
-      "posted_at": "2026-12-24T08:53:37.143Z",
-      "lang": "ja"
     },
     {
       "source": "youtube",
