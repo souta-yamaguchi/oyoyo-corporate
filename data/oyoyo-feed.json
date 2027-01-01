@@ -1,12 +1,58 @@
 {
-  "updated_at": "2026-12-31T01:27:31+00:00",
-  "count": 28,
+  "updated_at": "2027-01-01T01:45:30+00:00",
+  "count": 26,
   "sources": {
+    "youtube": 8,
     "bluesky": 12,
-    "youtube": 10,
     "mastodon": 6
   },
   "items": [
+    {
+      "source": "youtube",
+      "text": "Oyoyo",
+      "author": "Maslee - Topic",
+      "url": "https://www.youtube.com/watch?v=87mv25QtE2U",
+      "posted_at": "2026-12-31T23:04:26Z",
+      "lang": "",
+      "video_title": "Oyoyo",
+      "kind": "video_title"
+    },
+    {
+      "source": "bluesky",
+      "text": "シンデレラ編終わりました　お、オヨヨ…(涙)　ここ数年のソシャゲのストーリーの中ですごいクオリティで印象に残る話だった　興味ある人、やりなさい",
+      "author": "@hirako-shougun.bsky.social",
+      "url": "https://bsky.app/profile/hirako-shougun.bsky.social/post/3n5y6ok5clc2r",
+      "posted_at": "2026-12-31T17:14:47.345Z",
+      "lang": "ja"
+    },
+    {
+      "source": "bluesky",
+      "text": "もうチケット争奪戦が見えて……ｵﾖﾖ…🫠",
+      "author": "@mikima.bsky.social",
+      "url": "https://bsky.app/profile/mikima.bsky.social/post/3n5xmrndeq22t",
+      "posted_at": "2026-12-31T11:54:23.446Z",
+      "lang": "ja"
+    },
+    {
+      "source": "youtube",
+      "text": "oyoyo gabarau",
+      "author": "Mai Dammak tv",
+      "url": "https://www.youtube.com/watch?v=sFM5a9Ejzf4",
+      "posted_at": "2026-12-31T05:46:17Z",
+      "lang": "",
+      "video_title": "oyoyo gabarau",
+      "kind": "video_title"
+    },
+    {
+      "source": "youtube",
+      "text": "Oyoyo",
+      "author": "Release - Topic",
+      "url": "https://www.youtube.com/watch?v=437wZP8JMS4",
+      "posted_at": "2026-12-31T01:52:43Z",
+      "lang": "",
+      "video_title": "Oyoyo",
+      "kind": "video_title"
+    },
     {
       "source": "bluesky",
       "text": "何があるかわからないから年末年始の予定行けなくなっちゃったよ　オヨヨ　もう親戚フルメンバーで駅伝観ることもないんだなあ",
@@ -58,26 +104,6 @@
       "lang": "ja"
     },
     {
-      "source": "youtube",
-      "text": "Oyoyo: Baba Atiku ya dira a Kano ",
-      "author": "Madubi TV ",
-      "url": "https://www.youtube.com/watch?v=85p-ycF3QZc",
-      "posted_at": "2026-12-30T07:01:03Z",
-      "lang": "",
-      "video_title": "Oyoyo: Baba Atiku ya dira a Kano ",
-      "kind": "video_title"
-    },
-    {
-      "source": "youtube",
-      "text": "Game Over: Super Gussun Oyoyo (SNES)",
-      "author": "RedWaluigiTime2011",
-      "url": "https://www.youtube.com/watch?v=fL7XCdEBZ6w",
-      "posted_at": "2026-12-30T05:30:18Z",
-      "lang": "",
-      "video_title": "Game Over: Super Gussun Oyoyo (SNES)",
-      "kind": "video_title"
-    },
-    {
       "source": "bluesky",
       "text": "あと昨日の今日やから仕方ないけどﾊﾟｯｺのご本はアニメイトにもメロブにもなかった……ｵﾖﾖ……ニミンの私服……",
       "author": "@kashiwa88.bsky.social",
@@ -110,58 +136,12 @@
       "lang": "ja"
     },
     {
-      "source": "youtube",
-      "text": "OYOYO NADIRIRMB #keşfetbeniöneçıkar",
-      "author": "kapatıldısuanlık",
-      "url": "https://www.youtube.com/watch?v=zrWC_JTsSyA",
-      "posted_at": "2026-12-29T18:31:02Z",
-      "lang": "",
-      "video_title": "OYOYO NADIRIRMB #keşfetbeniöneçıkar",
-      "kind": "video_title"
-    },
-    {
-      "source": "youtube",
-      "text": "oyoyo #blackpink #ytdayibenionecikarnolur #kpop",
-      "author": "●모카●",
-      "url": "https://www.youtube.com/watch?v=M4sCrRKuSOQ",
-      "posted_at": "2026-12-29T17:43:37Z",
-      "lang": "",
-      "video_title": "oyoyo #blackpink #ytdayibenionecikarnolur #kpop",
-      "kind": "video_title"
-    },
-    {
       "source": "bluesky",
       "text": "ｵﾖﾖ...ありがとうございます！😭\nあまり自分自身がVRChatに入れておらず...！会いに行きます！🐈=3",
       "author": "@wa5hthedish.bsky.social",
       "url": "https://bsky.app/profile/wa5hthedish.bsky.social/post/3n5t25zpdl22p",
       "posted_at": "2026-12-29T16:10:38.649Z",
       "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "台紙データ忘れた？！と思って確認したらちゃんと入ってたし完成イメージも添えたのにオヨヨ…泣",
-      "author": "@siuushio.bsky.social",
-      "url": "https://bsky.app/profile/siuushio.bsky.social/post/3n5syseck3222",
-      "posted_at": "2026-12-29T15:46:13.948Z",
-      "lang": "ja"
-    },
-    {
-      "source": "bluesky",
-      "text": "無双はお、おれ⋯モブ武将に夢をみてたタイプで⋯というか脳内でこういう感じでは！？って創作してたがいざ実装されると「おあー！！！！！！！（解釈！！！解釈が！！！）」ってなってオヨヨってコントローラー置きがち　悲しい俺の心が狭い",
-      "author": "@staruto.bsky.social",
-      "url": "https://bsky.app/profile/staruto.bsky.social/post/3n5sojhvums2u",
-      "posted_at": "2026-12-29T12:42:16.448Z",
-      "lang": "ja"
-    },
-    {
-      "source": "youtube",
-      "text": "SAJIDA OYOYO NANA BATULAH ",
-      "author": "Majalisar bege Majalisar bege",
-      "url": "https://www.youtube.com/watch?v=Zfc4C9k4egE",
-      "posted_at": "2026-12-29T08:00:09Z",
-      "lang": "",
-      "video_title": "SAJIDA OYOYO NANA BATULAH ",
-      "kind": "video_title"
     },
     {
       "source": "youtube",
