@@ -1,12 +1,22 @@
 {
-  "updated_at": "2027-01-01T01:45:30+00:00",
-  "count": 26,
+  "updated_at": "2027-01-02T01:46:32+00:00",
+  "count": 27,
   "sources": {
-    "youtube": 8,
+    "youtube": 9,
     "bluesky": 12,
     "mastodon": 6
   },
   "items": [
+    {
+      "source": "youtube",
+      "text": "Oyoyo Chukwuoma (Studio Session) Ft. Winifred Tochi",
+      "author": "CHRISOLO EDUKEYZ",
+      "url": "https://www.youtube.com/watch?v=gbXur8Pwlvg",
+      "posted_at": "2027-01-01T11:00:06Z",
+      "lang": "",
+      "video_title": "Oyoyo Chukwuoma (Studio Session) Ft. Winifred Tochi",
+      "kind": "video_title"
+    },
     {
       "source": "youtube",
       "text": "Oyoyo",
@@ -35,22 +45,22 @@
     },
     {
       "source": "youtube",
-      "text": "oyoyo gabarau",
-      "author": "Mai Dammak tv",
-      "url": "https://www.youtube.com/watch?v=sFM5a9Ejzf4",
-      "posted_at": "2026-12-31T05:46:17Z",
+      "text": "Mma Oyoyo",
+      "author": "M-Josh - Topic",
+      "url": "https://www.youtube.com/watch?v=bBumPD3bPFM",
+      "posted_at": "2026-12-31T10:01:37Z",
       "lang": "",
-      "video_title": "oyoyo gabarau",
+      "video_title": "Mma Oyoyo",
       "kind": "video_title"
     },
     {
       "source": "youtube",
-      "text": "Oyoyo",
-      "author": "Release - Topic",
-      "url": "https://www.youtube.com/watch?v=437wZP8JMS4",
-      "posted_at": "2026-12-31T01:52:43Z",
+      "text": "Oyoyo Chukwuoma",
+      "author": "Chrisolo Edukeyz - Topic",
+      "url": "https://www.youtube.com/watch?v=F6GOLG1JN88",
+      "posted_at": "2026-12-31T10:01:29Z",
       "lang": "",
-      "video_title": "Oyoyo",
+      "video_title": "Oyoyo Chukwuoma",
       "kind": "video_title"
     },
     {
